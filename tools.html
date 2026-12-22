@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free online metronome and tuner | Pine Groove Music School (concept)</title>
+<meta name="description" content="A free metronome with tap tempo and time signatures, guitar reference tones and a microphone tuner, all in your browser. Concept website by Ember Codes.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3E2416">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/shrikhand.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap head-in">
+  <a class="logo" href="index.html" aria-label="Pine Groove Music School, home"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 60" width="230" height="60" role="img" aria-label="Pine Groove Music School"><circle cx="30" cy="30" r="27" fill="#E8A317"/><circle cx="30" cy="30" r="20" fill="#D9541E"/><circle cx="30" cy="30" r="13" fill="#3E2416"/><path d="M30 14 l9 14 h-5 l7 10 h-22 l7 -10 h-5z" fill="#6B7A2A" stroke="#F7E9CC" stroke-width="1.5" stroke-linejoin="round"/><circle cx="30" cy="30" r="2" fill="#F7E9CC"/><text x="66" y="33" font-family="Shrikhand, Cooper Black, serif" font-size="26" fill="#E8A317" textLength="156" lengthAdjust="spacingAndGlyphs">Pine Groove</text><text x="67" y="52" font-family="Outfit, Arial, sans-serif" font-weight="700" font-size="10" letter-spacing="3" fill="#F7E9CC" textLength="150" lengthAdjust="spacingAndGlyphs">MUSIC SCHOOL · SHILLONG</text></svg>
+</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav" id="nav" aria-label="Main"><a href="teachers.html">Find a teacher</a><a href="courses.html">Courses & fees</a><a href="tools.html" aria-current=page>Metronome & tuner</a><a href="bands.html">Student bands</a><a href="about.html">About</a><a class="cta" href="trial.html">Book a trial</a></nav>
+</div></header>
+<main id="main">
+<section class="page-head"><div class="wrap"><p class="eyebrow">Practice tools</p><h1>Metronome &amp; tuner</h1><p class="lead">Free, in your browser, no app needed. The tuner asks for your microphone only when you press Start.</p></div></section>
+<div class="wrap tools"><section class="tool" id="metro" aria-labelledby="m-h"><h2 id="m-h">Metronome</h2><p class="bpm" aria-live="polite"><span id="bpm">96</span> <small>BPM</small></p><p class="tempo-name" id="tempo-name">Andante, a walking pace</p>
+  <label class="sr-only" for="bpm-r">Tempo in beats per minute</label><input type="range" id="bpm-r" min="40" max="220" value="96">
+  <div class="seg" role="group" aria-label="Beats per bar"><label><input type="radio" name="sig" value="2"><span>2/4</span></label><label><input type="radio" name="sig" value="3"><span>3/4</span></label><label><input type="radio" name="sig" value="4" checked><span>4/4</span></label><label><input type="radio" name="sig" value="6"><span>6/4</span></label></div>
+  <div class="beats" id="beats" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="row-btns"><button class="btn btn-m" type="button" id="m-go">Start</button><button class="btn" type="button" id="m-tap">Tap tempo</button><button class="btn btn-m" type="button" data-nudge="-1" aria-label="One beat per minute slower">−1</button><button class="btn btn-m" type="button" data-nudge="1" aria-label="One beat per minute faster">+1</button></div></section>
+<section class="tool" id="tuner" aria-labelledby="t-h"><h2 id="t-h">Tuner</h2><p style="margin:0 0 6px">Play a reference note for each guitar string, or tune with your microphone.</p>
+  <div class="strings" role="group" aria-label="Guitar reference tones"><button type="button" data-f="82.41" aria-pressed="false">E<small>6th · low E</small></button><button type="button" data-f="110.00" aria-pressed="false">A<small>5th</small></button><button type="button" data-f="146.83" aria-pressed="false">D<small>4th</small></button><button type="button" data-f="196.00" aria-pressed="false">G<small>3rd</small></button><button type="button" data-f="246.94" aria-pressed="false">B<small>2nd</small></button><button type="button" data-f="329.63" aria-pressed="false">e<small>1st · high E</small></button></div>
+  <div class="needle-box"><svg viewBox="0 0 300 120" aria-hidden="true"><path d="M30 110 A120 120 0 0 1 270 110" fill="none" stroke="#F7E9CC" stroke-width="3"/><path d="M150 0 v18" stroke="#E8A317" stroke-width="4"/><line id="needle" x1="150" y1="110" x2="150" y2="14" stroke="#D9541E" stroke-width="5" stroke-linecap="round"/><circle cx="150" cy="110" r="8" fill="#E8A317"/></svg></div>
+  <p class="reading" id="t-note" aria-live="polite">–</p><p class="reading-sub" id="t-sub">Press Start and play one string.</p>
+  <div class="row-btns"><button class="btn btn-m" type="button" id="t-go">Start microphone tuner</button></div><p class="note-small">Your sound stays on your device; nothing is recorded or sent.</p></section></div>
+</main>
+<footer class="site-foot"><div class="stripes" aria-hidden="true"></div><div class="wrap">
+  <div class="foot-top"><h2>Come and make some noise.</h2><a class="btn btn-m" href="trial.html">Book a ₹300 trial</a></div>
+  <div class="foot-grid">
+    <div><p class="foot-h">Pine Groove</p><p>A music school in Laban, Shillong: guitar, keys, drums, vocals, bass, violin and ukulele, for kids, teens and grown-ups.</p></div>
+    <div><p class="foot-h">Learn</p><ul><li><a href="teachers.html">Find a teacher</a></li><li><a href="courses.html">Courses &amp; fees</a></li><li><a href="trial.html">Trial lesson</a></li></ul></div>
+    <div><p class="foot-h">Play</p><ul><li><a href="tools.html">Metronome &amp; tuner</a></li><li><a href="bands.html">Student bands</a></li><li><a href="about.html">Our story</a></li></ul></div>
+    <div><p class="foot-h">Visit</p><ul><li>Laban, Shillong 793004</li><li><a href="mailto:hello@pinegroovemusic.com">hello@pinegroovemusic.com</a></li><li>+91 87943 20516</li><li>Mon–Sat, 2 pm – 8 pm</li></ul></div>
+  </div>
+  <div class="concept"><span>Concept website designed by <a href="https://embercodes.com/?utm_source=concept-site&utm_medium=referral&utm_campaign=pine-groove">Ember Codes</a>. Pine Groove Music School is not a real school; teachers, bands, fees, reviews and contact details are samples.</span><span>&copy; 2026 Ember Codes</span></div>
+</div></footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
